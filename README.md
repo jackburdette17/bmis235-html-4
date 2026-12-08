@@ -42,6 +42,16 @@ To change a logo, replace the .jpg with a new one using the same filename.
 If images are ever moved to a subfolder, change the IMAGE_PATH setting at the top of data.js.
 Notes
 
+## Peer review
+
+My classmate Christian tested the site. He confirmed that all 11 teams and all 22 drivers load, the logos show up, and the layout works at phone size. He gave me four things to fix:
+
+1. **Williams and Sainz bios.** They said Albon and Sainz were race winners at Williams. Albon has no wins, and Sainz's wins came at Ferrari. I corrected both bios.
+2. **Mercedes bio wording.** "Rookie-turned-second-year driver" read awkwardly, so it now says "second-year driver."
+3. **Karting ages.** These were marked `// VERIFY` in `data.js`. I checked each one and removed the comments.
+4. **Logos.** He said the Haas, Racing Bulls, and Mercedes logos looked off (a checkerboard baked into the Haas image, a cut-off gray Racing Bulls logo, and a Mercedes logo that doesn't fill its box). I wasn't able to find 2026 versions of these logos without those issues, so I left them as they are.
+
+I completed three of his four suggestions. The logo issue is the only one still open, as i cant find images without the issues.
 
 For this assignment, the parts of it I did by hand were:
 The driver descriptions
