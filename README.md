@@ -8,7 +8,7 @@ Built with plain HTML, CSS, and JavaScript. No frameworks or build tools.
 
 Created by Jack Burdette (@jackburdette17).
 
-Live site: https://jackburdette17.github.io/Formula-1-drivers-info-page/
+Live site: https://jackburdette17.github.io/bmis235-html-4/
 
 How it works
 index.html shows a grid of team logos.
