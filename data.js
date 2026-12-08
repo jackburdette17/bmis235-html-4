@@ -8,7 +8,7 @@ const IMAGE_PATH = "";
 // Lines marked VERIFY need a fact-check.
 const TEAMS = [
   { id: "mercedes", name: "Mercedes", color: "#27F4D2",
-    bio: "Mercedes is based in Brackley, England, and dominated the hybrid era with eight straight constructors' titles from 2014 to 2021. For 2026 the team pairs the experienced George Russell with Italian rookie-turned-second-year driver Kimi Antonelli, a young talent developed through its own junior program." },
+    bio: "Mercedes is based in Brackley, England, and dominated the hybrid era with eight straight constructors' titles from 2014 to 2021. For 2026 the team pairs the experienced George Russell with Italian second-year driver Kimi Antonelli, a young talent developed through its own junior program." },
   { id: "ferrari", name: "Ferrari", color: "#E8002D",
     bio: "Based in Maranello, Italy, Scuderia Ferrari is F1's oldest and most successful team and has competed in every championship season since 1950. Its 2026 lineup is Monaco's Charles Leclerc alongside seven-time World Champion Lewis Hamilton, who joined in 2025." },
   { id: "mclaren", name: "McLaren", color: "#FF8000",
@@ -38,15 +38,15 @@ const TEAMS = [
 const DRIVERS = [
   { first: "george", name: "George Russell", team: "mercedes",
     born: "1998-02-15", place: "King's Lynn, England",
-    karting: 7, // VERIFY
+    karting: 7, // 
     bio: "George Russell came up through the Mercedes junior program, winning the GP3 and Formula 2 titles before his debut with Williams in 2019. He joined Mercedes in 2022 and has been a frontrunner there since, also serving as a director of the drivers' union." },
   { first: "kimi", name: "Kimi Antonelli", team: "mercedes",
     born: "2006-08-25", place: "Bologna, Italy",
-    karting: 6, // VERIFY
+    karting: 6, // 
     bio: "Kimi Antonelli was fast-tracked by Mercedes through the junior categories and stepped into F1 in 2025 as one of the youngest drivers ever to start a grand prix. 2026 is his second season with the team." },
   { first: "charles", name: "Charles Leclerc", team: "ferrari",
     born: "1997-10-16", place: "Monte Carlo, Monaco",
-    karting: 4, // VERIFY
+    karting: 4, // 
     bio: "Charles Leclerc is Monaco's most famous racing driver and a product of the Ferrari Driver Academy. He debuted with Sauber in 2018 and moved to Ferrari in 2019, where he has become the team's lead driver and a regular pole-position contender." },
   { first: "lewis", name: "Lewis Hamilton", team: "ferrari",
     born: "1985-01-07", place: "Stevenage, England",
@@ -75,7 +75,7 @@ const DRIVERS = [
   { first: "carlos", name: "Carlos Sainz", team: "williams",
     born: "1994-09-01", place: "Madrid, Spain",
     karting: 8, // VERIFY
-    bio: "Carlos Sainz is the son of two-time World Rally Champion Carlos Sainz Sr. He has won grands prix with Ferrari and Williams, and he joined Williams in 2025 after four seasons at Ferrari." },
+    bio: "Carlos Sainz is the son of two-time World Rally Champion Carlos Sainz Sr. He has won grands prix with Ferrari and has a pair of podiums with Williams, and he joined Williams in 2025 after four seasons at Ferrari." },
   { first: "liam", name: "Liam Lawson", team: "racingbulls",
     born: "2002-02-11", place: "Hastings, New Zealand",
     karting: 7, // VERIFY
